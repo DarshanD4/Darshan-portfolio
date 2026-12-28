@@ -341,7 +341,7 @@ const ProfileCardComponent = ({
                     <div style={{ textAlign: "center", fontFamily: "inherit" }}>
                       <p style={{ color: "#38bdf8", fontWeight: "700", fontSize: "0.75rem", textTransform: "uppercase", letterSpacing: "0.15em", margin: 0 }}>Darshan MP</p>
                       <p style={{ fontSize: "0.75rem", color: "rgba(255, 255, 255, 0.9)", lineHeight: "1.6", marginTop: "0.75rem", marginBottom: 0 }}>
-                        Cross-platform mobile developer & AI engineer. Specialized in Flutter, React, Firebase, and deep learning architectures.
+                        Cross-platform mobile developer & AI engineer. Specialized in Flutter, Firebase, Supabase, and deep learning architectures.
                       </p>
                     </div>
                   </div>

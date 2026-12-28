@@ -79,7 +79,7 @@ function About() {
               >
                 ProFIM 360DT
               </a>
-              . I translate complex product workflows into fast, responsive, and maintainable applications using Flutter, React, and serverless backends.
+              . I translate complex product workflows into fast, responsive, and maintainable applications using Flutter and serverless cloud backends.
             </p>
             <p>
               My engineering background spans mobile architecture, REST API integration, state management, and applied artificial intelligence—including designing CNN and LSTM-based deepfake verification models that reach verified 85% accuracy.

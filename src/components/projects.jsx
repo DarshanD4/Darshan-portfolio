@@ -71,15 +71,15 @@ function Projects() {
       productionTag: "Delivered for ProFIM 360DT · Live",
       timeline: "Nov 27 – Dec 17, 2026",
       role: "Freelance Full-Stack & AI Developer",
-      platform: "Web (React 19 + Cloudflare Workers)",
+      platform: "Web (TypeScript + Cloudflare Workers)",
       status: "Live Production Deployment",
       architectureType: "Serverless Edge + Gemini AI",
       category: "B2B AI SaaS & Web Scraping",
       description:
         "Freelance B2B opportunity discovery and sales-strategy platform engineered for ProFIM 360DT (Coimbatore). Reads a client website URL or pitch to build an Ideal Customer Profile, locks discovery strictly to target cities, extracts decision-makers with verified phones and email provenance, computes a 7-factor fit score, and generates a 7-step sales funnel plus personalized outreach drafts.",
       tech: [
-        "React 19",
         "TypeScript",
+        "Vite",
         "Tailwind CSS v4",
         "Cloudflare Workers",
         "Google Gemini AI",
@@ -89,7 +89,7 @@ function Projects() {
       ],
       mockup: <LeaditMockup />,
       architecture: [
-        { layer: "Frontend", name: "React + Vercel", tech: "Cloud Lavender UI / Zod" },
+        { layer: "Frontend", name: "Web App + Vercel", tech: "TypeScript / Tailwind / Zod" },
         { layer: "Auth & DB", name: "Firebase Suite", tech: "RS256 Auth + Firestore CRM" },
         { layer: "Edge API", name: "Cloudflare Worker", tech: "JWT Guard + Edge Cache" },
         { layer: "Discovery", name: "Serper + Cheerio", tech: "City Lock & HTML Crawler" },
@@ -100,7 +100,7 @@ function Projects() {
           phase: "Phase 1 — MVP Foundation & Web Extraction",
           date: "Nov 27, 2026",
           milestone:
-            "Set up Cloudflare Worker + React scaffold, Firebase Auth/Firestore rules, City/Country search lock, Serper Maps + Search pages 1–3, and deep /about leadership & LinkedIn extraction.",
+            "Set up Cloudflare Worker + TypeScript web scaffold, Firebase Auth/Firestore rules, City/Country search lock, Serper Maps + Search pages 1–3, and deep /about leadership & LinkedIn extraction.",
         },
         {
           phase: "Phase 2 — Opportunity Intelligence Engine 2.0",

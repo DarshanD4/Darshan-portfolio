@@ -36,7 +36,7 @@ export default function Credentials() {
       year: "Nov – Dec 2026",
       actionText: "View Live App ↗",
       url: "https://leadit-kappa.vercel.app/",
-      description: "Full-stack B2B lead intelligence & 7-step sales funnel web app built with React, Cloudflare Workers, and Gemini AI.",
+      description: "Full-stack B2B lead intelligence & 7-step sales funnel web app built with TypeScript, Cloudflare Workers, and Gemini AI.",
       verified: true,
     },
     {

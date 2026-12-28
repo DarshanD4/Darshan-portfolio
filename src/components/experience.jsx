@@ -45,7 +45,7 @@ function Experience() {
         "Engineered Leadit, a full-stack B2B AI Lead & Opportunity Intelligence platform tailored for ProFIM 360DT (profim360.com).",
         "Built a serverless Cloudflare Workers API (TypeScript, Cheerio, Google Gemini Flash-Lite) with RS256 Firebase JWT verification, edge caching, and strict city-only discovery via Serper Search & Maps.",
         "Implemented automated client-URL ICP extraction, 7-factor opportunity fit scoring (0–100), decision-maker phone/email provenance, and a 7-step sales & marketing funnel.",
-        "Deployed the React 19 + Tailwind v4 frontend on Vercel with an Outreach Studio (signed mailto:, LinkedIn DM, Call Script), Cloud Firestore CRM persistence, CSV export, and two-way Google Sheets sync.",
+        "Deployed the TypeScript + Tailwind v4 web frontend on Vercel with an Outreach Studio (signed mailto:, LinkedIn DM, Call Script), Cloud Firestore CRM persistence, CSV export, and two-way Google Sheets sync.",
       ],
     },
     {

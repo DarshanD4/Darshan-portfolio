@@ -115,7 +115,7 @@ function Hero() {
             className="mt-10 pt-6 border-t border-slate-200/70 dark:border-neutral-800 flex items-center gap-2 flex-wrap justify-center lg:justify-start"
           >
             <span className="text-xs font-bold uppercase tracking-wider text-slate-400 mr-2">Core Tech:</span>
-            {["Flutter", "Dart", "React", "Python", "REST APIs", "Firebase", "PyTorch / CNN"].map((tech) => (
+            {["Flutter", "Dart", "Python", "REST APIs", "Firebase", "Supabase", "PyTorch / CNN"].map((tech) => (
               <span key={tech} className="tech-tag">
                 {tech}
               </span>
