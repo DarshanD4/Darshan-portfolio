@@ -58,7 +58,7 @@ export default function Credentials() {
       year: "2024",
       actionText: "View Letter ↗",
       certData: codeInfiniteCert,
-      description: "React Native and Android mobile engineering, Supabase backend, and real-time MVP delivery.",
+      description: "Flutter and Android mobile engineering, Supabase backend, and real-time MVP delivery.",
       verified: true,
     },
     {

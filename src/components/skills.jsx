@@ -23,7 +23,7 @@ function Skills() {
         "Responsive UI (Phone, Tablet, Galaxy Z Fold & Flip adaptation)",
         "Local-First 0ms Architecture & Crash-Proof Auto-Save",
         "REST API Integration & Resilient Caching",
-        "React Native & Cross-Platform Bridge",
+        "Flutter Widget Architecture & Performance Profiling",
         "Custom Canvas Painters & Micro-Animations",
       ],
       highlights: "Production mobile apps delivered at ByteCraft, Code Infinite & Workout Tracker",

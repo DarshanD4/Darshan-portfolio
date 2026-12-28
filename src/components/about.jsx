@@ -4,7 +4,7 @@ function About() {
   const highlights = [
     {
       title: "Mobile-First Focus",
-      desc: "Architecting responsive, high-framerate mobile applications for iOS & Android using Flutter and React Native.",
+      desc: "Architecting responsive, high-framerate mobile applications for iOS & Android using Flutter and Dart.",
       icon: (
         <svg className="w-5 h-5 text-sky-600 dark:text-sky-400" fill="none" stroke="currentColor" strokeWidth="2.2" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />

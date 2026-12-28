@@ -74,7 +74,7 @@ function Experience() {
       type: "Mobile & Real-Time Systems",
       certData: codeInfiniteCert,
       bullets: [
-        "React Native & Android application development, delivering fluid cross-platform experiences.",
+        "Flutter & Android application development, delivering fluid cross-platform experiences.",
         "API / backend integration with structured network services and JSON payloads.",
         "Integrated Supabase backend for real-time authentication, row-level security, and PostgreSQL synchronization.",
         "Engineered real-time application features, modular UI components, and Figma-to-code prototype execution in 2-day MVP cycles.",
