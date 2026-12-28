@@ -61,7 +61,7 @@ function About() {
           {/* Story Narrative */}
           <div className="lg:col-span-6 space-y-5 text-slate-600 dark:text-slate-300 leading-relaxed text-base">
             <p>
-              I am a cross-platform mobile developer who has completed production engineering internships at{" "}
+              I am a cross-platform mobile and full-stack AI developer who has completed production internships at{" "}
               <a
                 href="https://bytecraftstudios.in/"
                 target="_blank"
@@ -70,7 +70,16 @@ function About() {
               >
                 ByteCraft Studios
               </a>{" "}
-              and <strong>Code Infinite</strong>. I translate complex product workflows into fast, responsive, and maintainable applications using Flutter and React Native.
+              and <strong>Code Infinite</strong>, and delivered freelance B2B AI software for{" "}
+              <a
+                href="https://www.profim360.com/"
+                target="_blank"
+                rel="noreferrer"
+                className="font-bold text-slate-900 dark:text-white underline decoration-sky-500 decoration-2 hover:text-sky-600 dark:hover:text-sky-400 transition"
+              >
+                ProFIM 360DT
+              </a>
+              . I translate complex product workflows into fast, responsive, and maintainable applications using Flutter, React, and serverless backends.
             </p>
             <p>
               My engineering background spans mobile architecture, REST API integration, state management, and applied artificial intelligence—including designing CNN and LSTM-based deepfake verification models that reach verified 85% accuracy.

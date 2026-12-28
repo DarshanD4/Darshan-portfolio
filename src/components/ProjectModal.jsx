@@ -42,10 +42,15 @@ export default function ProjectModal({ isOpen, onClose, project }) {
         >
           {/* Top Header */}
           <div className="flex items-center justify-between px-6 sm:px-8 py-5 border-b border-slate-200/80 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-800/40">
-            <div className="flex items-center gap-3">
+            <div className="flex items-center gap-2.5 flex-wrap">
               <span className="px-3 py-1 rounded-full bg-sky-50 dark:bg-sky-950/70 border border-sky-200 dark:border-sky-800 text-[11px] font-extrabold text-sky-700 dark:text-sky-300 uppercase tracking-wider">
                 {project.badge || "Case Study"}
               </span>
+              {project.timeline && (
+                <span className="px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-[11px] font-mono font-bold text-slate-600 dark:text-slate-300">
+                  {project.timeline}
+                </span>
+              )}
               <span className="text-xs font-semibold text-slate-500 dark:text-slate-400 hidden sm:inline">
                 {project.category}
               </span>
@@ -75,10 +80,14 @@ export default function ProjectModal({ isOpen, onClose, project }) {
             </div>
 
             {/* Quick Meta Cards */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-700/80 text-xs">
+            <div className="grid grid-cols-2 sm:grid-cols-5 gap-4 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-700/80 text-xs">
               <div>
                 <span className="text-slate-400 font-bold block uppercase tracking-wider text-[10px]">Role</span>
                 <span className="font-bold text-slate-900 dark:text-white text-sm">{project.role || "Developer"}</span>
+              </div>
+              <div>
+                <span className="text-slate-400 font-bold block uppercase tracking-wider text-[10px]">Timeline</span>
+                <span className="font-bold text-sky-600 dark:text-sky-400 text-sm">{project.timeline || "2026"}</span>
               </div>
               <div>
                 <span className="text-slate-400 font-bold block uppercase tracking-wider text-[10px]">Platform</span>
@@ -141,6 +150,35 @@ export default function ProjectModal({ isOpen, onClose, project }) {
               </div>
             )}
 
+            {/* Build Timeline Milestones (when provided) */}
+            {project.buildTimeline && (
+              <div>
+                <h3 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">
+                  Project Delivery Timeline
+                </h3>
+                <div className="relative border-l-2 border-sky-200 dark:border-sky-800/80 ml-2 pl-5 space-y-4">
+                  {project.buildTimeline.map((phase, idx) => (
+                    <div key={idx} className="relative">
+                      <span className="absolute -left-[25px] top-1.5 w-2.5 h-2.5 rounded-full bg-sky-500 ring-4 ring-sky-100 dark:ring-sky-950" />
+                      <div className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-700/80">
+                        <div className="flex flex-wrap items-center justify-between gap-2 mb-1">
+                          <span className="text-xs font-extrabold text-slate-900 dark:text-white">
+                            {phase.phase}
+                          </span>
+                          <span className="text-[11px] font-mono font-bold px-2 py-0.5 rounded bg-sky-50 dark:bg-sky-950/70 text-sky-700 dark:text-sky-300 border border-sky-200/70 dark:border-sky-800">
+                            {phase.date}
+                          </span>
+                        </div>
+                        <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                          {phase.milestone}
+                        </p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
             {/* Key Contributions Checklist */}
             {project.contributions && (
               <div>
@@ -199,7 +237,7 @@ export default function ProjectModal({ isOpen, onClose, project }) {
                     <path strokeLinecap="round" strokeLinejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
                     <path strokeLinecap="round" strokeLinejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
-                  <span>View Project Demo</span>
+                  <span>{project.demoLabel || "View Project Demo"}</span>
                 </a>
               )}
 

@@ -62,14 +62,14 @@ function Skills() {
       coreTech: "Firebase & Supabase",
       subSkills: [
         "Supabase (PostgreSQL, Row Level Security, HMAC Signed URLs)",
-        "RESTful API Architecture & JSON Serialization",
+        "Cloudflare Workers (TypeScript, Edge Cache, RS256 JWT)",
+        "RESTful API Architecture & NDJSON Streaming",
         "Firebase Auth, Firestore & Cloud Storage",
-        "Supabase Realtime WebSockets & Database Events",
+        "Serper Maps/Search & Google Sheets API v4",
         "Node.js & Express Endpoints",
         "OAuth & Role-Based Access Control (RBAC)",
-        "API Security & Rate Limiting",
       ],
-      highlights: "Real-time sync for social communities, fitness ecosystems & enterprise ERPs",
+      highlights: "Real-time sync for SaaS platforms, fitness ecosystems & enterprise ERPs",
     },
     {
       id: "database",

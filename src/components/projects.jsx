@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import ProjectModal from "./ProjectModal";
 import {
   EdprowiseMockup,
+  LeaditMockup,
   WorkoutTrackerMockup,
   NetGapMockup,
   LipSyncMockup,
@@ -19,6 +20,7 @@ function Projects() {
       subtitle: "Enterprise Employee Management & ERP Platform",
       badge: "PROFESSIONAL PROJECT",
       productionTag: "Built in Production",
+      timeline: "Jun 2026 – Sep 2026",
       role: "Flutter Developer",
       platform: "Cross-Platform (iOS, Android, Tablet)",
       status: "Active Production Deployment",
@@ -62,11 +64,88 @@ function Projects() {
       code: null,
     },
     {
+      id: "leadit",
+      title: "Leadit",
+      subtitle: "AI Lead & Opportunity Intelligence Platform (Client: ProFIM 360DT)",
+      badge: "FREELANCE CLIENT PROJECT",
+      productionTag: "Delivered for ProFIM 360DT · Live",
+      timeline: "Nov 27 – Dec 17, 2026",
+      role: "Freelance Full-Stack & AI Developer",
+      platform: "Web (React 19 + Cloudflare Workers)",
+      status: "Live Production Deployment",
+      architectureType: "Serverless Edge + Gemini AI",
+      category: "B2B AI SaaS & Web Scraping",
+      description:
+        "Freelance B2B opportunity discovery and sales-strategy platform engineered for ProFIM 360DT (Coimbatore). Reads a client website URL or pitch to build an Ideal Customer Profile, locks discovery strictly to target cities, extracts decision-makers with verified phones and email provenance, computes a 7-factor fit score, and generates a 7-step sales funnel plus personalized outreach drafts.",
+      tech: [
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "Cloudflare Workers",
+        "Google Gemini AI",
+        "Firebase Auth & Firestore",
+        "Serper Maps & Search",
+        "Google Sheets API v4",
+      ],
+      mockup: <LeaditMockup />,
+      architecture: [
+        { layer: "Frontend", name: "React + Vercel", tech: "Cloud Lavender UI / Zod" },
+        { layer: "Auth & DB", name: "Firebase Suite", tech: "RS256 Auth + Firestore CRM" },
+        { layer: "Edge API", name: "Cloudflare Worker", tech: "JWT Guard + Edge Cache" },
+        { layer: "Discovery", name: "Serper + Cheerio", tech: "City Lock & HTML Crawler" },
+        { layer: "AI Engine", name: "Gemini Flash-Lite", tech: "7-Factor Score & Funnel" },
+      ],
+      buildTimeline: [
+        {
+          phase: "Phase 1 — MVP Foundation & Web Extraction",
+          date: "Nov 27, 2026",
+          milestone:
+            "Set up Cloudflare Worker + React scaffold, Firebase Auth/Firestore rules, City/Country search lock, Serper Maps + Search pages 1–3, and deep /about leadership & LinkedIn extraction.",
+        },
+        {
+          phase: "Phase 2 — Opportunity Intelligence Engine 2.0",
+          date: "Nov 30, 2026",
+          milestone:
+            "Built Natural-Language & Client-URL ICP Builder, 7-factor opportunity scoring (0–100), Observed Facts vs. AI Hypotheses separation, Outreach Studio, and two-way Google Sheets sync.",
+        },
+        {
+          phase: "Phase 3 — UX Audit, Identity & Cloud Lavender UI",
+          date: "Dec 1, 2026",
+          milestone:
+            "Completed desktop/mobile responsiveness audit, wired real signed-in user sender identity into outreach drafts with 1-click mailto: launch, and unified the UI under a 4-pastel Cloud Lavender design system.",
+        },
+        {
+          phase: "Phase 4 — Rebrand, Live Deploy & Client Validation",
+          date: "Dec 2 – Dec 17, 2026",
+          milestone:
+            "Deployed backend Worker to Cloudflare Workers and frontend to Vercel, designed custom app icons/favicons, validated ProFIM 360DT (Coimbatore) production discovery workflow, and delivered full documentation.",
+        },
+      ],
+      contributions: [
+        "Built automated Client-URL ICP Builder (POST /api/icp) extracting target industries, buyer roles, and signals from live sites like profim360.com.",
+        "Implemented strict city-only discovery combining Serper Google Maps, Web Search, and a Cheerio crawler under Cloudflare's 50-subrequest free-tier cap.",
+        "Engineered role-ranked decision-maker extraction with phone numbers (tel:, +91), 5-tier email provenance badges, and LinkedIn profile matching.",
+        "Designed transparent 7-factor scoring (0–100) that strictly separates source-cited Observed Facts from AI Hypotheses.",
+        "Created Outreach Studio generating signed Cold Emails, LinkedIn DMs, and Call Scripts with Cloud Firestore CRM persistence and Google Sheets sync.",
+        "Secured backend endpoints with stateless RS256 Firebase JWT verification and Cloudflare Edge Cache (30m search / 4h site TTL).",
+      ],
+      features: [
+        "Client URL to Auto-ICP Extraction & Strict City-Only Geography Lock (e.g., Coimbatore, India).",
+        "Real-time NDJSON streaming telemetry tracking Domains, Sites Scraped, Pages Read, Emails, and Phones Found.",
+        "Expandable 7-Step Sales & Marketing Funnel per company (Awareness -> Stakeholders -> Pain Diagnosis -> Outreach -> Qualification -> Demo -> Pilot).",
+        "Protected CRM Workspace in Cloud Firestore with pipeline stages, notes, CSV export, and two-way Google Sheets v4 sync.",
+      ],
+      demo: "https://leadit-kappa.vercel.app/",
+      demoLabel: "Open Live App",
+      code: null,
+    },
+    {
       id: "workout-engine",
       title: "Workout Tracker",
       subtitle: "Hybrid Workout & Nutrition Engine with Crash-Proof Recovery",
       badge: "FLAGSHIP APPLICATION",
       productionTag: "0ms Offline Resilience · Fold & Flip Ready",
+      timeline: "Oct 2026",
       role: "Lead Full-Stack Mobile Architect",
       platform: "Flutter 3.x (Android, iOS, Foldables, Tablets)",
       status: "Production-Grade Architecture",
@@ -118,6 +197,7 @@ function Projects() {
       subtitle: "Mindset-Based Entrepreneur Community & AI Matchmaking",
       badge: "STARTUP PROJECT",
       productionTag: "Real-World Product",
+      timeline: "2025 – 2026",
       role: "Mobile Engineer & Co-Founder",
       platform: "React Native (iOS & Android)",
       status: "Beta Testing",
@@ -153,6 +233,7 @@ function Projects() {
       subtitle: "Audio-Visual Temporal Anomaly Verification AI",
       badge: "RESEARCH & AI MODEL",
       productionTag: "85% Verified Accuracy",
+      timeline: "Dec 2025 – Jan 2026",
       role: "AI / Deep Learning Researcher",
       platform: "Python / PyTorch Framework",
       status: "Benchmark Validated",
@@ -188,6 +269,7 @@ function Projects() {
       subtitle: "Offline-First Mobile Budget & Expense Analytics",
       badge: "MOBILE APPLICATION",
       productionTag: "Production MVP",
+      timeline: "Aug 2024 – Sep 2024",
       role: "Flutter Mobile Developer",
       platform: "Flutter (Android & iOS)",
       status: "Completed & Deployed",
@@ -275,6 +357,12 @@ function Projects() {
                             {project.productionTag}
                           </span>
                         )}
+
+                        {project.timeline && (
+                          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-[11px] font-mono font-bold text-slate-600 dark:text-slate-300">
+                            {project.timeline}
+                          </span>
+                        )}
                       </div>
 
                       {/* Main Title & Subtitle */}
@@ -324,7 +412,7 @@ function Projects() {
                             <path strokeLinecap="round" strokeLinejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
                             <path strokeLinecap="round" strokeLinejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                           </svg>
-                          <span>View Demo</span>
+                          <span>{project.demoLabel || "View Demo"}</span>
                         </a>
                       )}
 

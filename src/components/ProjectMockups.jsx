@@ -358,3 +358,103 @@ export function WorkoutTrackerMockup() {
     </div>
   );
 }
+
+export function LeaditMockup() {
+  return (
+    <div className="w-full rounded-2xl bg-gradient-to-br from-slate-950 via-[#181433] to-indigo-950/90 p-4 sm:p-6 text-white font-sans shadow-xl border border-indigo-900/60">
+      {/* Top Header */}
+      <div className="flex items-center justify-between border-b border-indigo-900/60 pb-3 mb-4">
+        <div className="flex items-center gap-2.5">
+          <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-[#C2B4F7] to-[#5C46C2] text-white font-extrabold flex items-center justify-center text-xs shadow-xs">
+            LI
+          </div>
+          <div>
+            <div className="flex items-center gap-1.5">
+              <span className="text-xs font-bold tracking-tight text-white">LEADIT AI ENGINE</span>
+              <span className="px-2 py-0.2 rounded-full bg-indigo-500/20 text-indigo-300 text-[10px] font-bold border border-indigo-500/30">
+                Freelance · ProFIM 360DT
+              </span>
+            </div>
+            <span className="text-[10px] text-slate-400">B2B Opportunity Discovery & 7-Step Sales Funnel</span>
+          </div>
+        </div>
+
+        <div className="flex items-center gap-1.5 text-[10px] text-emerald-400 bg-emerald-950/50 px-2.5 py-1 rounded-lg border border-emerald-800/60 font-mono">
+          <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+          <span>Live on Vercel</span>
+        </div>
+      </div>
+
+      {/* Auto-ICP + City Lock Bar */}
+      <div className="p-3 rounded-xl bg-slate-900/90 border border-indigo-900/50 mb-3.5 flex flex-wrap items-center justify-between gap-2 text-[11px]">
+        <div className="flex items-center gap-2">
+          <span className="px-2 py-0.5 rounded bg-[#5C46C2]/30 text-[#C2B4F7] font-mono text-[10px] font-bold border border-[#5C46C2]/50">
+            Client ICP
+          </span>
+          <span className="text-slate-200 font-semibold">profim360.com</span>
+        </div>
+        <div className="flex items-center gap-2 text-[10px] text-slate-400 font-mono">
+          <span>📍 Coimbatore, India</span>
+          <span className="px-1.5 py-0.2 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+            Strict City Lock
+          </span>
+        </div>
+      </div>
+
+      {/* Sample Opportunity Card */}
+      <div className="p-3.5 rounded-xl bg-slate-900/95 border border-slate-800 mb-3.5 space-y-2.5">
+        <div className="flex items-center justify-between gap-2">
+          <div>
+            <span className="text-xs font-bold text-white block">Manufacturing Account · Verified Fit</span>
+            <span className="text-[10px] text-indigo-300">Primary Buyer: Director / Plant Operations Head</span>
+          </div>
+          <div className="text-right">
+            <span className="px-2.5 py-1 rounded-lg bg-emerald-500/20 text-emerald-300 font-mono text-xs font-extrabold border border-emerald-500/30">
+              92 / 100 Fit
+            </span>
+          </div>
+        </div>
+
+        {/* Verified Contacts & Facts vs Hypotheses */}
+        <div className="grid grid-cols-2 gap-2 text-[10px] pt-2 border-t border-slate-800/80">
+          <div className="p-2 rounded-lg bg-slate-800/60 border border-slate-700/50">
+            <span className="text-slate-400 block">Contact Provenance</span>
+            <span className="text-emerald-400 font-bold">✓ +91 Phone · Verified Email · LinkedIn</span>
+          </div>
+          <div className="p-2 rounded-lg bg-slate-800/60 border border-slate-700/50">
+            <span className="text-slate-400 block">7-Step Sales Funnel</span>
+            <span className="text-[#C2B4F7] font-bold">Awareness → Outreach → Pilot Ready</span>
+          </div>
+        </div>
+      </div>
+
+      {/* Live Telemetry & Sync Footer */}
+      <div className="grid grid-cols-4 gap-2 text-center mb-3 text-[10px]">
+        <div className="p-2 rounded-lg bg-slate-900/80 border border-slate-800">
+          <span className="font-mono font-bold text-white block">6</span>
+          <span className="text-slate-400">Domains</span>
+        </div>
+        <div className="p-2 rounded-lg bg-slate-900/80 border border-slate-800">
+          <span className="font-mono font-bold text-white block">11</span>
+          <span className="text-slate-400">Pages Read</span>
+        </div>
+        <div className="p-2 rounded-lg bg-slate-900/80 border border-slate-800">
+          <span className="font-mono font-bold text-emerald-400 block">14</span>
+          <span className="text-slate-400">Emails</span>
+        </div>
+        <div className="p-2 rounded-lg bg-slate-900/80 border border-slate-800">
+          <span className="font-mono font-bold text-sky-400 block">36</span>
+          <span className="text-slate-400">Phones</span>
+        </div>
+      </div>
+
+      <div className="flex items-center justify-between text-[11px] text-slate-400 pt-2 border-t border-indigo-900/50">
+        <span className="flex items-center gap-1.5">
+          <span className="w-1.5 h-1.5 rounded-full bg-[#C2B4F7]" />
+          <span>Cloudflare Worker + Gemini Flash-Lite + Google Sheets Sync</span>
+        </span>
+        <span className="text-slate-500 font-mono text-[10px]">Nov–Dec 2026</span>
+      </div>
+    </div>
+  );
+}

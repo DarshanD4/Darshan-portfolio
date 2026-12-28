@@ -29,6 +29,17 @@ export default function Credentials() {
 
   const primaryCredentials = [
     {
+      status: "FREELANCE CLIENT PROJECT",
+      statusColor: "indigo",
+      domain: "Leadit — AI B2B Platform",
+      organization: "ProFIM 360DT (Coimbatore)",
+      year: "Nov – Dec 2026",
+      actionText: "View Live App ↗",
+      url: "https://leadit-kappa.vercel.app/",
+      description: "Full-stack B2B lead intelligence & 7-step sales funnel web app built with React, Cloudflare Workers, and Gemini AI.",
+      verified: true,
+    },
+    {
       status: "INTERNSHIP COMPLETED",
       statusColor: "emerald",
       domain: "Flutter Development",
@@ -118,7 +129,9 @@ export default function Credentials() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-40px" }}
               transition={{ duration: 0.4, delay: idx * 0.08 }}
-              className="pro-card p-6 flex flex-col justify-between hover:shadow-lg transition-all"
+              className={`pro-card p-6 flex flex-col justify-between hover:shadow-lg transition-all ${
+                idx === 0 ? "sm:col-span-2 lg:col-span-3" : ""
+              }`}
             >
               <div>
                 {/* Status Pill */}

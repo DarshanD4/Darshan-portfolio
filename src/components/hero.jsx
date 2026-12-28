@@ -44,7 +44,7 @@ function Hero() {
 
             <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-sky-50 dark:bg-sky-950/70 border border-sky-200/80 dark:border-sky-800 text-xs font-semibold text-sky-700 dark:text-sky-300">
               <span className="w-1.5 h-1.5 rounded-full bg-sky-500" />
-              Completed Internships · ByteCraft & Code Infinite
+              Freelance (ProFIM 360DT) & Completed Internships
             </span>
           </motion.div>
 
