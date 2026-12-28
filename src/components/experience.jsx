@@ -83,7 +83,7 @@ function Experience() {
   ];
 
   return (
-    <section id="experience" className="py-24 px-4 sm:px-8 bg-white dark:bg-slate-900/80 border-t border-slate-200/70 dark:border-slate-800 transition-colors duration-500">
+    <section id="experience" className="py-24 px-4 sm:px-8 bg-white dark:bg-black border-t border-slate-200/70 dark:border-neutral-800 transition-colors duration-500">
       <div className="max-w-4xl mx-auto">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-16">
@@ -99,7 +99,7 @@ function Experience() {
         </div>
 
         {/* Vertical Timeline */}
-        <div className="relative border-l-2 border-slate-200 dark:border-slate-700 ml-4 sm:ml-8 pl-6 sm:pl-10 space-y-12">
+        <div className="relative border-l-2 border-slate-200 dark:border-neutral-800 ml-4 sm:ml-8 pl-6 sm:pl-10 space-y-12">
           {timeline.map((item, index) => (
             <motion.div
               key={`${item.company}-${item.role}`}
@@ -113,9 +113,9 @@ function Experience() {
               <span className="absolute -left-[31px] sm:-left-[47px] top-6 flex h-4 w-4 items-center justify-center rounded-full bg-emerald-500 ring-4 ring-emerald-100 dark:ring-emerald-950 ring-offset-2 ring-offset-white dark:ring-offset-slate-900" />
 
               {/* Card Container */}
-              <div className="pro-card p-6 sm:p-8 bg-slate-50/50 dark:bg-slate-800/50 hover:bg-white dark:hover:bg-slate-800 transition-all">
+              <div className="pro-card p-6 sm:p-8 bg-slate-50/50 dark:bg-neutral-900/50 hover:bg-white dark:hover:bg-neutral-900 transition-all">
                 {/* Header row */}
-                <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4 border-b border-slate-200/80 dark:border-slate-700 pb-5">
+                <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4 border-b border-slate-200/80 dark:border-neutral-800 pb-5">
                   <div className="flex items-start gap-4">
                     {item.logo ? (
                       <a
@@ -164,7 +164,7 @@ function Experience() {
                     </div>
                   </div>
 
-                  <span className="self-start sm:self-center px-3.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-700 dark:text-slate-300">
+                  <span className="self-start sm:self-center px-3.5 py-1.5 rounded-xl bg-slate-100 dark:bg-neutral-900 border border-slate-200 dark:border-neutral-800 text-xs font-bold text-slate-700 dark:text-slate-300">
                     {item.period}
                   </span>
                 </div>
@@ -182,7 +182,7 @@ function Experience() {
                 </ul>
 
                 {/* Proof Action Button */}
-                <div className="mt-7 pt-5 border-t border-slate-200/80 dark:border-slate-700/80 flex flex-wrap items-center justify-between gap-3">
+                <div className="mt-7 pt-5 border-t border-slate-200/80 dark:border-neutral-800/80 flex flex-wrap items-center justify-between gap-3">
                   <div className="flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400">
                     <svg className="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
@@ -208,7 +208,7 @@ function Experience() {
                         href={item.certData.pdfUrl}
                         target="_blank"
                         rel="noreferrer"
-                        className="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold transition"
+                        className="p-2 rounded-xl bg-slate-100 dark:bg-neutral-900 hover:bg-slate-200 dark:hover:bg-neutral-800 text-slate-700 dark:text-slate-200 text-xs font-bold transition"
                         title="Open PDF directly"
                       >
                         <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">

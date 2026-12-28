@@ -303,7 +303,7 @@ function Projects() {
   return (
     <section
       id="projects"
-      className="py-24 px-4 sm:px-8 bg-slate-50/60 dark:bg-slate-900/40 border-t border-slate-200/70 dark:border-slate-800 transition-colors duration-500"
+      className="py-24 px-4 sm:px-8 bg-slate-50/60 dark:bg-black border-t border-slate-200/70 dark:border-neutral-800 transition-colors duration-500"
     >
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
@@ -331,7 +331,7 @@ function Projects() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-60px" }}
                 transition={{ duration: 0.5, delay: 0.1 }}
-                className="pro-card p-6 sm:p-10 bg-white dark:bg-slate-800/80 hover:shadow-xl transition-all"
+                className="pro-card p-6 sm:p-10 bg-white dark:bg-neutral-900/80 hover:shadow-xl transition-all"
               >
                 <div
                   className={`grid gap-8 lg:grid-cols-12 items-center ${
@@ -359,7 +359,7 @@ function Projects() {
                         )}
 
                         {project.timeline && (
-                          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-[11px] font-mono font-bold text-slate-600 dark:text-slate-300">
+                          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 dark:bg-neutral-900 border border-slate-200 dark:border-neutral-800 text-[11px] font-mono font-bold text-slate-600 dark:text-slate-300">
                             {project.timeline}
                           </span>
                         )}
@@ -389,7 +389,7 @@ function Projects() {
                     </div>
 
                     {/* Action Buttons */}
-                    <div className="flex flex-wrap items-center gap-3 pt-5 border-t border-slate-100 dark:border-slate-800">
+                    <div className="flex flex-wrap items-center gap-3 pt-5 border-t border-slate-100 dark:border-neutral-800">
                       <button
                         type="button"
                         onClick={() => setActiveProjectModal(project)}
@@ -406,7 +406,7 @@ function Projects() {
                           href={project.demo}
                           target="_blank"
                           rel="noreferrer"
-                          className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 dark:hover:bg-slate-600 text-slate-900 dark:text-white text-xs font-bold transition"
+                          className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-neutral-800 hover:bg-slate-200 dark:hover:bg-neutral-700 text-slate-900 dark:text-white text-xs font-bold transition"
                         >
                           <svg className="w-3.5 h-3.5 text-sky-500" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
@@ -421,7 +421,7 @@ function Projects() {
                           href={project.code}
                           target="_blank"
                           rel="noreferrer"
-                          className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-900 dark:text-white border border-slate-200 dark:border-slate-700 text-xs font-bold transition shadow-2xs"
+                          className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white dark:bg-neutral-900 hover:bg-slate-50 dark:hover:bg-neutral-800 text-slate-900 dark:text-white border border-slate-200 dark:border-neutral-800 text-xs font-bold transition shadow-2xs"
                         >
                           <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
@@ -450,7 +450,7 @@ function Projects() {
         </div>
 
         {/* Stack Game Bonus Showcase */}
-        <div className="mt-12 p-6 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="mt-12 p-6 rounded-2xl bg-white dark:bg-neutral-900 border border-slate-200 dark:border-neutral-800 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-sky-50 dark:bg-sky-950/60 border border-sky-200 dark:border-sky-800 flex items-center justify-center text-sky-600 dark:text-sky-400 font-bold">
               3D
@@ -460,7 +460,7 @@ function Projects() {
                 <h4 className="text-base font-bold text-slate-900 dark:text-white">
                   3D Isometric Stack Mobile Game
                 </h4>
-                <span className="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 font-semibold">
+                <span className="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 dark:bg-neutral-800 text-slate-600 dark:text-slate-300 font-semibold">
                   Flutter Canvas & Physics
                 </span>
               </div>
@@ -474,7 +474,7 @@ function Projects() {
             href="https://drive.google.com/file/d/1E8C0MZWOEh87k_q2hu7Ebufelaav7LPu/view?usp=drivesdk"
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 dark:hover:bg-slate-600 text-slate-900 dark:text-white text-xs font-bold transition shrink-0"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-100 dark:bg-neutral-800 hover:bg-slate-200 dark:hover:bg-neutral-700 text-slate-900 dark:text-white text-xs font-bold transition shrink-0"
           >
             <span>Play Demo Video</span>
             <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">

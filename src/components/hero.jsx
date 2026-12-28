@@ -37,7 +37,7 @@ function Hero() {
         <div className="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left">
           {/* Status Badge */}
           <motion.div variants={itemVariants} className="mb-6 flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
-            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900 dark:bg-slate-800 text-white text-xs font-semibold shadow-xs border border-slate-800 dark:border-slate-700">
+            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900 dark:bg-neutral-900 text-white text-xs font-semibold shadow-xs border border-slate-800 dark:border-neutral-800">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
               <span>Available for Full-Time Roles & Opportunities</span>
             </span>
@@ -90,7 +90,7 @@ function Hero() {
               href="/Darshan_MP_Resume.pdf"
               target="_blank"
               rel="noreferrer"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-900 dark:text-white border border-slate-200 dark:border-slate-700 text-sm font-bold shadow-xs hover:shadow-sm transition"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white dark:bg-neutral-900 hover:bg-slate-50 dark:hover:bg-neutral-800 text-slate-900 dark:text-white border border-slate-200 dark:border-neutral-800 text-sm font-bold shadow-xs hover:shadow-sm transition"
             >
               <svg className="w-4 h-4 text-sky-600 dark:text-sky-400" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
@@ -100,7 +100,7 @@ function Hero() {
 
             <a
               href="#credentials"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-slate-100 dark:bg-slate-800/80 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-sm font-bold transition"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-slate-100 dark:bg-neutral-900/80 hover:bg-slate-200 dark:hover:bg-neutral-800 text-slate-700 dark:text-slate-200 text-sm font-bold transition"
             >
               <svg className="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
@@ -112,7 +112,7 @@ function Hero() {
           {/* Core Tech Stack Pills */}
           <motion.div 
             variants={itemVariants}
-            className="mt-10 pt-6 border-t border-slate-200/70 dark:border-slate-800 flex items-center gap-2 flex-wrap justify-center lg:justify-start"
+            className="mt-10 pt-6 border-t border-slate-200/70 dark:border-neutral-800 flex items-center gap-2 flex-wrap justify-center lg:justify-start"
           >
             <span className="text-xs font-bold uppercase tracking-wider text-slate-400 mr-2">Core Tech:</span>
             {["Flutter", "Dart", "React", "Python", "REST APIs", "Firebase", "PyTorch / CNN"].map((tech) => (

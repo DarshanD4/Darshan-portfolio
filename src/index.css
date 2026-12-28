@@ -45,23 +45,23 @@ html.theme-light, html:not(.dark) {
   --ambient-orb-3: rgba(14, 165, 233, 0.08);
 }
 
-/* 🌙 Dark Mode (3:00 PM - 9:00 AM) */
+/* 🌙 Dark Mode (3:00 PM - 9:00 AM) - True Black */
 html.dark, html.theme-dark, html.theme-night {
-  --bg-main: #091540;
-  --surface-card: #0e1c4e;
-  --surface-card-muted: #152766;
-  --border-subtle: rgba(118, 146, 255, 0.35);
-  --border-active: #abd2fa;
-  --text-primary: #f0f6ff;
-  --text-secondary: #abd2fa;
-  --text-muted: #93b9e4;
-  --theme-highlight: #7692FF;
+  --bg-main: #000000;
+  --surface-card: #0c0c0c;
+  --surface-card-muted: #171717;
+  --border-subtle: rgba(255, 255, 255, 0.12);
+  --border-active: rgba(56, 189, 248, 0.55);
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --theme-highlight: #38bdf8;
   --primary-btn-bg: #0284c7;
   --primary-btn-hover: #0369a1;
   --primary-btn-text: #ffffff;
-  --ambient-orb-1: rgba(27, 44, 193, 0.4);
-  --ambient-orb-2: rgba(118, 146, 255, 0.28);
-  --ambient-orb-3: rgba(9, 21, 64, 0.95);
+  --ambient-orb-1: rgba(255, 255, 255, 0.03);
+  --ambient-orb-2: rgba(56, 189, 248, 0.04);
+  --ambient-orb-3: rgba(0, 0, 0, 0.95);
 }
 
 html {
@@ -121,9 +121,11 @@ body {
   transition: background-color 0.5s ease, border-color 0.5s ease;
 }
 
+html.dark .glass-panel,
+html.theme-dark .glass-panel,
 html.theme-night .glass-panel {
-  background: rgba(19, 28, 46, 0.85);
-  border-color: rgba(51, 65, 85, 0.8);
+  background: rgba(10, 10, 10, 0.88);
+  border-color: rgba(255, 255, 255, 0.12);
 }
 
 .glow-pill {
@@ -178,8 +180,10 @@ html.theme-night .glass-panel {
   border-radius: 9999px;
 }
 
+html.dark ::-webkit-scrollbar-thumb,
+html.theme-dark ::-webkit-scrollbar-thumb,
 html.theme-night ::-webkit-scrollbar-thumb {
-  background: #334155;
+  background: #27272a;
 }
 
 ::-webkit-scrollbar-thumb:hover {

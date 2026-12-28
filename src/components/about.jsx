@@ -41,7 +41,7 @@ function About() {
   ];
 
   return (
-    <section id="about" className="py-24 px-4 sm:px-8 bg-slate-50/60 dark:bg-slate-900/40 border-t border-slate-200/70 dark:border-slate-800 transition-colors duration-500">
+    <section id="about" className="py-24 px-4 sm:px-8 bg-slate-50/60 dark:bg-black border-t border-slate-200/70 dark:border-neutral-800 transition-colors duration-500">
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
@@ -111,7 +111,7 @@ function About() {
                 className="pro-card p-6 flex flex-col justify-between"
               >
                 <div>
-                  <div className="w-10 h-10 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 flex items-center justify-center mb-4 shadow-2xs">
+                  <div className="w-10 h-10 rounded-xl bg-slate-50 dark:bg-neutral-900 border border-slate-200/80 dark:border-neutral-800 flex items-center justify-center mb-4 shadow-2xs">
                     {item.icon}
                   </div>
                   <h3 className="text-base font-bold text-slate-900 dark:text-white mb-2">{item.title}</h3>

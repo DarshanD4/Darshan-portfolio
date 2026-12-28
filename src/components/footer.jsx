@@ -6,7 +6,7 @@ function Footer() {
   };
 
   return (
-    <footer className="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/90 px-4 sm:px-8 py-10 text-slate-500 dark:text-slate-400 transition-colors duration-500">
+    <footer className="border-t border-slate-200 dark:border-neutral-800 bg-white dark:bg-black px-4 sm:px-8 py-10 text-slate-500 dark:text-slate-400 transition-colors duration-500">
       <div className="max-w-6xl mx-auto flex flex-col sm:flex-row gap-6 items-center justify-between text-center sm:text-left">
         <div>
           <a href="#hero" className="text-base font-bold text-slate-900 dark:text-white inline-flex items-center gap-2">
@@ -26,7 +26,7 @@ function Footer() {
             type="button"
             onClick={scrollToTop}
             aria-label="Scroll to top"
-            className="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 shadow-2xs transition cursor-pointer"
+            className="p-2.5 rounded-xl bg-slate-100 dark:bg-neutral-900 hover:bg-slate-200 dark:hover:bg-neutral-800 text-slate-700 dark:text-slate-200 shadow-2xs transition cursor-pointer"
           >
             <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 10l7-7m0 0l7 7m-7-7v18" />

@@ -22,7 +22,7 @@ export const THEME_INFO = {
     hours: "3 PM – 9 AM",
     colorHex: "#38bdf8",
     emoji: "🌙",
-    description: "Deep midnight dark mode (Active 3:00 PM – 9:00 AM)",
+    description: "True black dark mode (Active 3:00 PM – 9:00 AM)",
   },
 };
 

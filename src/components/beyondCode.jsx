@@ -25,9 +25,9 @@ export default function BeyondCode() {
   ];
 
   return (
-    <section className="py-20 px-4 sm:px-8 bg-slate-50/60 dark:bg-slate-900/40 border-t border-slate-200/70 dark:border-slate-800 transition-colors duration-500">
+    <section className="py-20 px-4 sm:px-8 bg-slate-50/60 dark:bg-black border-t border-slate-200/70 dark:border-neutral-800 transition-colors duration-500">
       <div className="max-w-4xl mx-auto">
-        <div className="pro-card p-8 sm:p-12 bg-white dark:bg-slate-800/90 text-center relative overflow-hidden">
+        <div className="pro-card p-8 sm:p-12 bg-white dark:bg-neutral-900/90 text-center relative overflow-hidden">
           {/* Subtle Accent Glow */}
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-96 h-24 bg-gradient-to-b from-sky-400/15 to-transparent blur-2xl pointer-events-none" />
 
@@ -50,7 +50,7 @@ export default function BeyondCode() {
             {interests.map((item) => (
               <div
                 key={item.label}
-                className="p-4 rounded-xl bg-slate-50/80 dark:bg-slate-900/50 border border-slate-200/70 dark:border-slate-700/60 flex items-start gap-3"
+                className="p-4 rounded-xl bg-slate-50/80 dark:bg-neutral-950 border border-slate-200/70 dark:border-neutral-800/60 flex items-start gap-3"
               >
                 <span className="text-xl shrink-0 mt-0.5">{item.emoji}</span>
                 <div>
